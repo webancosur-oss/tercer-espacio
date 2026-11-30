@@ -38,7 +38,7 @@
 .heading h2 {
   margin: 0;
   color: #14282b;
-  font-family: Georgia, 'Times New Roman', serif;
+  font-family: var(--font-heading);
   font-size: clamp(48px, 5vw, 78px);
   font-weight: 400;
   line-height: 0.98;
@@ -128,7 +128,7 @@
     ),
     #073f3d;
   color: #ffffff;
-  font-family: Georgia, 'Times New Roman', serif;
+  font-family: var(--font-heading);
   text-align: center;
   line-height: 0.9;
 }
@@ -262,7 +262,7 @@
   margin: 0;
 
   color: #14282b;
-  font-family: Georgia, 'Times New Roman', serif;
+  font-family: var(--font-heading);
   font-size: clamp(25px, 2.25vw, 34px);
   font-weight: 400;
   line-height: 1.06;
@@ -350,7 +350,7 @@
   margin: 0;
 
   color: #14282b;
-  font-family: Georgia, 'Times New Roman', serif;
+  font-family: var(--font-heading);
   font-size: 34px;
   font-weight: 400;
 }

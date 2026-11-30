@@ -77,10 +77,7 @@
   margin:
     25px 0 0;
 
-  font-family:
-    Georgia,
-    'Times New Roman',
-    serif;
+  font-family: var(--font-heading);
 
   font-size:
     clamp(
@@ -298,10 +295,7 @@
 
   color: #ffffff;
 
-  font-family:
-    Georgia,
-    'Times New Roman',
-    serif;
+  font-family: var(--font-heading);
 
   font-size: 30px;
 

@@ -282,10 +282,7 @@
 .fallback strong {
   margin-top: 5px;
 
-  font-family:
-    Georgia,
-    'Times New Roman',
-    serif;
+  font-family: var(--font-heading);
 
   font-size: 32px;
 
@@ -418,10 +415,7 @@
 
   color: var(--podcast-text);
 
-  font-family:
-    Georgia,
-    'Times New Roman',
-    serif;
+  font-family: var(--font-heading);
 
   font-size: 24px;
 

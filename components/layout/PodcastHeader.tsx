@@ -1,6 +1,5 @@
 'use client';
 
-import Image from 'next/image';
 import { useState } from 'react';
 import { FaWhatsapp } from 'react-icons/fa';
 import { SiSpotify, SiYoutube } from 'react-icons/si';
@@ -35,7 +34,7 @@ export default function PodcastHeader() {
     >
       <div className={styles.container}>
 
-        {/* LOGO */}
+        {/* NOMBRE */}
 
         <a
           href="#inicio"
@@ -43,14 +42,9 @@ export default function PodcastHeader() {
           onClick={closeMenu}
           aria-label="Tercer Espacio - Inicio"
         >
-          <Image
-            src="/images/podcast/logo.svg"
-            alt="Tercer Espacio Podcast"
-            width={180}
-            height={52}
-            priority
-            className={styles.logoImage}
-          />
+          <span className={styles.logoText}>
+            Tercer Espacio
+          </span>
         </a>
 
         {/* NAVEGACIÓN DESKTOP */}

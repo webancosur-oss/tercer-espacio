@@ -23,7 +23,7 @@
 .header h2 {
   margin-top: 25px;
 
-  font-family: Georgia, serif;
+  font-family: var(--font-heading);
 
   font-size: clamp(48px, 5.5vw, 75px);
 
@@ -97,7 +97,7 @@
 }
 
 .info h3 {
-  font-family: Georgia, serif;
+  font-family: var(--font-heading);
 
   font-size: 30px;
 

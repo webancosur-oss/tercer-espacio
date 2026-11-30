@@ -8,10 +8,10 @@
 
   background:
     rgba(
-      5,
-      47,
-      46,
-      0.98
+      10,
+      26,
+      23,
+      0.97
     );
 
   color: #ffffff;
@@ -74,14 +74,22 @@
   text-decoration: none;
 }
 
-.logoImage {
+.logoText {
   display: block;
 
-  width: 170px;
+  font-family: var(--font-heading);
 
-  height: auto;
+  font-size: 24px;
 
-  max-width: 100%;
+  font-weight: 700;
+
+  letter-spacing: 0;
+
+  line-height: 1;
+
+  color: #ffffff;
+
+  white-space: nowrap;
 }
 
 /* =========================================================
@@ -111,10 +119,7 @@
       0.88
     );
 
-  font-family:
-    Arial,
-    Helvetica,
-    sans-serif;
+  font-family: var(--font-heading);
 
   font-size: 10px;
 
@@ -464,8 +469,8 @@
     gap: 25px;
   }
 
-  .logoImage {
-    width: 150px;
+  .logoText {
+    font-size: 21px;
   }
 
   .desktopNav {
@@ -509,8 +514,8 @@
     gap: 12px;
   }
 
-  .logoImage {
-    width: 118px;
+  .logoText {
+    font-size: 19px;
   }
 
   .desktopNav,
@@ -546,7 +551,7 @@
 
     padding: 7px;
 
-    background: #052f2e;
+    background: #0a1a17;
 
     border:
       1px solid
@@ -682,8 +687,8 @@
     min-height: 58px;
   }
 
-  .logoImage {
-    width: 105px;
+  .logoText {
+    font-size: 17px;
   }
 
   .mobileActions {
